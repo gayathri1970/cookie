@@ -20,7 +20,7 @@ consentForm.addEventListener("submit", function (e) {
   const fullName = consentFormData.get("userName");
 
   modalText.innerHTML = `<div class="modal-inner-loading">
-  <img src="images/loading.svg" class="loading" />
+  <img src="./loading.svg" class="loading" />
 
   <p id="uploadText">Uploading your data to the dark web...</p>
 </div> `;
@@ -35,7 +35,7 @@ consentForm.addEventListener("submit", function (e) {
     ).innerHTML = `<h2>Thank you <span class="modal-display-name">${fullName}</span> sucker!</h2>
 <p>we just sold the rights to your eternal soul</p>
 <div class="idiot-gif">
-<img src="images/pirate.gif" alt="pirate laugh"/>
+<img src="./pirate.gif" alt="pirate laugh"/>
 </div>
 `;
 
